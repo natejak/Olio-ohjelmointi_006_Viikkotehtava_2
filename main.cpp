@@ -5,7 +5,13 @@ using namespace std;                                           // Allows using s
 
 int main()                                                   // Program entry point
 {
-    Game game(10);                                         // Creates a Game object with maximum value set to 10
+    int Maximum;
+    cout << "Please provide maximum number for the game:" << endl; // Asking for the max number
+    cin >> Maximum;
+
+
+
+    Game game(Maximum);                                         // Creates a Game object with maximum value set to 10
     game.play();                                                        // Starts the guessing game by calling the play() method
 
     cout << "Press <RETURN> to close this window..." << endl;         // Message to keep console window open
